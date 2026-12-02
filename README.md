@@ -58,3 +58,5 @@ docker build -t kraken-bootstrap .
 mkdir -p out
 docker run --rm -e OUTPUT_DIR=/out -v "$(pwd)/out:/out" kraken-bootstrap
 ```
+
+Le volume conserve le résultat dans `out/stations.parquet` sur l'hôte. Sous Linux, le dossier `out` doit être accessible en écriture à l'utilisateur du conteneur (UID 1000).
