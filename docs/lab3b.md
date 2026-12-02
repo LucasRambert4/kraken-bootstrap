@@ -1,0 +1,3 @@
+- Commit de déploiement dans `deployments` : `fa6d2a47ca2e735a1c20325931801f6da2c77b00`.
+- Run Airflow réussi : `manual__2026-12-02T06:05:21.982674+00:00`.
+- Commit de rollback du manifeste : `286b9882ddc6831a7c38ed63ed9a9198c305e74c`.
